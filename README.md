@@ -1,16 +1,16 @@
 # Hi, I'm Aishwarya 👋
 
-Full-Stack Developer | React.js | Node.js | MongoDB
+Full-Stack Developer | React.js | Node.js | MongoDB | Next.js 
 
 I build responsive web applications, REST APIs, and AI-powered solutions.
 
 ## 🛠️ Tech Stack
 
 Frontend:
-React.js, JavaScript, Tailwind CSS, HTML, CSS
+React.js, Redux, JavaScript, Tailwind CSS, HTML, CSS
 
 Backend:
-Node.js, Express.js, REST APIs, MongoDB
+Node.js, Express.js, REST APIs, MongoDB, Next.js
 
 Database:
 MongoDB, Mongoose, SQL
